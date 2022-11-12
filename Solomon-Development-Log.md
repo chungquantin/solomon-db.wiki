@@ -1,5 +1,3 @@
-# SDL - Solomon Development Log
-
 ## _What is it about?_
 
 A place to record the progress of building Solomon DB. This can be tracked as a commit changelog with detailed explanation.
